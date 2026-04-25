@@ -13,11 +13,11 @@ Currently teaching and mentoring the next generation of fullstack developers at 
 **Payzeep — Software Engineer**  
 Shipped 4+ fintech products: a payment gateway, admin portal, checkout plugin for merchants, and a POS monitoring dashboard. Led the migration from a monolithic frontend to a modular, code-split architecture. Directly contributed to the company hitting **300% of its annual revenue target within Q1**.
 
-**Indeed — Junior Software Engineer** *(via Decagon)*  
-Built frontend features across multiple product teams in React, TypeScript, and Cypress. Co-built an internal SDK and UI component library that **cut new-site delivery time by 33%** across engineering teams.
-
 **Brellium — Python Backend Engineer**  
 Designed and shipped AI-powered clinical compliance audit features using GPT-4o — prompt engineering, function calling, and REST API integration.
+
+**Indeed — Software Engineer** *(via Decagon)*  
+Built frontend features across multiple product teams in React, TypeScript, and Cypress. Co-built an internal SDK and UI component library that **cut new-site delivery time by 33%** across engineering teams.
 
 ---
 
