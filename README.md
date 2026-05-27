@@ -26,10 +26,13 @@ Built frontend features across multiple product teams in React, TypeScript, and 
 | Project | What it is | Stack | Link |
 |---|---|---|---|
 | FundFlowHub | Multi-role banking platform | Django · React · TypeScript | [fundflowhub.edemaukabi.dev](https://fundflowhub.edemaukabi.dev) |
-| Chapbook | Article publishing platform | Django · Next.js · TypeScript | [chapbook.vercel.app](https://chapbook.vercel.app) |
+| Chapbook | Article publishing platform | Django Rest Framework · Next.js · TypeScript | [chapbook.edemaukabi.dev](https://chapbook.edemaukabi.dev) |
 | Milky Express Shop | E-commerce store | React · TypeScript · Tailwind | [milky-express-shop.vercel.app](https://milky-express-shop.vercel.app) |
 | WebSecure | Web security demo app | Django · Python | [websecure.edemaukabi.dev](https://websecure.edemaukabi.dev) |
-| Portfolio | Personal portfolio | Django · React | [edemaukabi.dev](https://edemaukabi.dev) |
+| JobPreview | Job Search & Application tracker | Django Rest Framework · React | [jobpreview.edemaukabi.dev](https://jobpreview.edemaukabi.dev) |
+| LearnBuild | e-Learning LMS | NestJS · NextJS | [learnbuild.edemaukabi.dev](https://learnbuild.edemaukabi.dev) |
+| Portfolio | Personal portfolio | Django Rest Framework · React | [edemaukabi.dev](https://edemaukabi.dev) |
+
 
 ---
 
